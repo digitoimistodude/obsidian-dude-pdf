@@ -5,6 +5,27 @@
   src: url('__DUDE_FONT_URL__') format('woff2-variations');
 }
 
+@font-face {
+  font-family: 'Circular';
+  font-style: normal;
+  font-weight: 500;
+  src: url('__DUDE_FONT_CIRCULAR_500__') format('truetype');
+}
+
+@font-face {
+  font-family: 'Circular';
+  font-style: normal;
+  font-weight: 600;
+  src: url('__DUDE_FONT_CIRCULAR_600__') format('truetype');
+}
+
+@font-face {
+  font-family: 'Circular';
+  font-style: normal;
+  font-weight: 700;
+  src: url('__DUDE_FONT_CIRCULAR_700__') format('truetype');
+}
+
 :root {
   --dude-bg: #0d1117;
   --dude-fg: #ffffff;
@@ -105,20 +126,20 @@ body.dude-pdf-export h4,
 body.dude-pdf-export h5,
 body.dude-pdf-export h6 {
   color: #ffffff !important;
-  font-family: 'Geist Variable', 'Geist', sans-serif !important;
+  font-family: 'Circular', 'Geist Variable', 'Geist', sans-serif !important;
   font-weight: 600 !important;
-  font-variation-settings: 'wght' 600 !important;
+  font-variation-settings: normal !important;
   letter-spacing: -0.015em;
   border: 0 !important;
   line-height: 1.2;
 }
 
-body.dude-pdf-export h1 { font-size: 220%; margin: 1.2em 0 0.6em; letter-spacing: -0.025em; }
-body.dude-pdf-export h2 { font-size: 1.5rem; margin: 1.1em 0 0.5em; letter-spacing: -0.02em; }
+body.dude-pdf-export h1 { font-size: 220%; margin: 1.2em 0 0.6em; letter-spacing: -0.025em; font-weight: 700 !important; }
+body.dude-pdf-export h2 { font-size: 1.5rem; margin: 1.1em 0 0.5em; letter-spacing: -0.02em; font-weight: 700 !important; }
 body.dude-pdf-export h3 { font-size: 1.25rem; margin: 1em 0 0.4em; }
 body.dude-pdf-export h4 { font-size: 1.05rem; margin: 1em 0 0.4em; }
-body.dude-pdf-export h5 { font-size: 0.9rem; font-weight: 580 !important; font-variation-settings: 'wght' 580 !important; margin: 1em 0 0.3em; }
-body.dude-pdf-export h6 { font-size: 0.85rem; font-weight: 580 !important; font-variation-settings: 'wght' 580 !important; margin: 1em 0 0.3em; color: var(--dude-muted) !important; }
+body.dude-pdf-export h5 { font-size: 0.9rem; font-weight: 500 !important; margin: 1em 0 0.3em; }
+body.dude-pdf-export h6 { font-size: 0.85rem; font-weight: 500 !important; margin: 1em 0 0.3em; color: var(--dude-muted) !important; }
 
 body.dude-pdf-export a {
   color: var(--dude-link) !important;

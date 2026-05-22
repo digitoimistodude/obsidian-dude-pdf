@@ -105,13 +105,19 @@ class DudePdfPlugin extends Plugin {
 
     let stylesCss = await this.app.vault.adapter.read(`${this.manifest.dir}/styles.css`);
 
-    const fontRel = `${this.manifest.dir}/fonts/geist.woff2`;
     const adapter = this.app.vault.adapter;
-    const fontAbs = typeof adapter.getFullPath === 'function'
-      ? adapter.getFullPath(fontRel)
-      : path.join(adapter.basePath || '', fontRel);
-    const fontUrl = 'file://' + fontAbs.split('/').map(encodeURIComponent).join('/');
-    stylesCss = stylesCss.replace('__DUDE_FONT_URL__', fontUrl);
+    const fontUrl = (rel) => {
+      const abs = typeof adapter.getFullPath === 'function'
+        ? adapter.getFullPath(rel)
+        : path.join(adapter.basePath || '', rel);
+      return 'file://' + abs.split('/').map(encodeURIComponent).join('/');
+    };
+
+    stylesCss = stylesCss
+      .replace('__DUDE_FONT_URL__', fontUrl(`${this.manifest.dir}/fonts/geist.woff2`))
+      .replace('__DUDE_FONT_CIRCULAR_500__', fontUrl(`${this.manifest.dir}/fonts/circular-500.ttf`))
+      .replace('__DUDE_FONT_CIRCULAR_600__', fontUrl(`${this.manifest.dir}/fonts/circular-600.ttf`))
+      .replace('__DUDE_FONT_CIRCULAR_700__', fontUrl(`${this.manifest.dir}/fonts/circular-700.ttf`));
 
     return `<!DOCTYPE html>
 <html>
