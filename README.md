@@ -4,7 +4,7 @@
 
 Obsidian plugin that exports the active note to PDF with Dude branding: dark GitHub-style background, Geist font, mint corner glow, Dude logo on the first page, styled task checkboxes.
 
-<img width="843" height="892" alt="image" src="https://github.com/user-attachments/assets/bc20320f-0b6d-46bd-b31d-8c555f5d1192" />
+<img width="835" height="891" alt="image" src="https://github.com/user-attachments/assets/8381e2e0-caf9-4580-9e64-c10f26dec995" />
 
 ## Install
 
