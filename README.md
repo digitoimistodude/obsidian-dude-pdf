@@ -1,6 +1,10 @@
-# obsidian-dude-pdf
+# Export to PDF with Dude branding
+
+![Obsidian](https://img.shields.io/badge/Obsidian-%23483699.svg?style=for-the-badge&logo=obsidian&logoColor=white)
 
 Obsidian plugin that exports the active note to PDF with Dude branding: dark GitHub-style background, Geist font, mint corner glow, Dude logo on the first page, styled task checkboxes.
+
+<img width="843" height="892" alt="image" src="https://github.com/user-attachments/assets/bc20320f-0b6d-46bd-b31d-8c555f5d1192" />
 
 ## Install
 
@@ -9,5 +13,7 @@ Copy this folder into `<your-vault>/.obsidian/plugins/obsidian-dude-pdf/` and en
 ## Use
 
 Command palette → "Dude PDF Export: Export to PDF... (Dude branding)".
+
+<img width="852" height="301" alt="image" src="https://github.com/user-attachments/assets/562707e6-0d3c-4a3a-a660-dc9c2d185975" />
 
 Native save dialog appears. Done.
