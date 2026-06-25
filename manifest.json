@@ -1,7 +1,7 @@
 {
   "id": "obsidian-dude-pdf",
   "name": "Dude PDF Export",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "minAppVersion": "1.5.0",
   "description": "Export notes to PDF with Dude branding: GitHub-dark background, Inter font, large padding, logo in corner.",
   "author": "Dude",
