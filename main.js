@@ -127,8 +127,8 @@ ${container.outerHTML}
 
   // Replace every local image/embed with an inline base64 data URI so the
   // detached print window never has to resolve a vault path. file:// URLs break
-  // on spaces (the vault lives in ".../Brain dump") and wiki embeds (![[...]])
-  // often never render an <img> at all in an off-screen render container.
+  // on spaces in vault paths, and wiki embeds (![[...]]) often never render an
+  // <img> at all in an off-screen render container.
   async inlineImages(container, file) {
     const adapter = this.app.vault.adapter;
 
